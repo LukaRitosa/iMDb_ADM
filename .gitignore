@@ -1,0 +1,5 @@
+imdb/
+.env
+movies_actors.csv
+movies_actors_filtered.csv
+imdb_zadatak1.Rmd
